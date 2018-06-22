@@ -1,6 +1,6 @@
 # ARDrone and Autopiloting
 
-The ARDrone comes with an API/SDK that enables one to remotely command it.  It has been extended through the creation of a [wrapper API ARDrone Autonomy](https://ardrone-autonomy.readthedocs.io/) with ROS support, which means that roboticists or hacking enthusiasts can interface with the AR Drone family.  Unfortunately, this control is through wifi and therefore quite laggy. 
+The ARDrone comes with an API/SDK that enables one to remotely command it.  It has been extended through the creation of a [wrapper API ARDrone, Autonomy](https://ardrone-autonomy.readthedocs.io/) with ROS support, which means that roboticists or hacking enthusiasts can interface with the AR Drone family.  Unfortunately, this control is through wifi and therefore quite laggy. 
 
 # Lower level programming and software overrides.
 
